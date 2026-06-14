@@ -1,0 +1,54 @@
+<!-- source: https://www.quora.com/Is-Culture-Circle-a-legit-place-to-buy-Jordan-and-Yeezy-from-Has-anyone-ever-bought-a-sneaker-from-them -->
+<!-- engine: playwright(chromium-headless) -->
+<!-- http: 200 hash: 49c2e9d7765cc9fc -->
+
+I recently purchased a pair of NIKE Dunk low retro from Culture Circle, i did not do a proper research before ordering because i found them not to be legit. Hence the very next day i decided to cancel my order but they refused to do so saying that it is against their policy. I finally received my order after a week and when opened happened to receive a pair of FAKE SHOES as expected. There was color discolorations on the shoe tongue, stiches were popping out, the finishes were nor perfect and definitely not a pair of genuine one as i know the difference. I have raised this issue with them, but
+I recently purchased a pair of NIKE Dunk low retro from Culture Circle, i did not do a proper research before ordering because i found them not to be legit. Hence the very next day i decided to cancel my order but they refused to do so saying that it is against their policy. I finally received my order after a week and when opened happened to receive a pair of FAKE SHOES as expected. There was color discolorations on the shoe tongue, stiches were popping out, the finishes were nor perfect and definitely not a pair of genuine one as i know the difference. I have raised this issue with them, but unfortunately haven’t received any reply from them. I have asked them for a refund, but in vain. They even don’t have a direct number to call. BEWARE BEFORE PURCHASING FROM THEM, AS THEY ARE CHEATERS.
+They sell fake shoes
+They pulled out an amazing scam. I have UK 8 SIZE and I have already one evo sl which fits fine. I ordered one from their website in black color as it wasn't available at the store. Turns out the UK 8 of their shoe doesn't fit me. also, the branding is off. It seems like the shoe is just freshly made and the glues are also visible. I have compared the shoe with original, there are so many design issues and also the size. also the shoe weight is more than orginal. They are selling fake shoes and there is no return possibility. They tell it is limited addition and take some m
+They sell fake shoes
+They pulled out an amazing scam. I have UK 8 SIZE and I have already one evo sl which fits fine. I ordered one from their website in black color as it wasn't available at the store. Turns out the UK 8 of their shoe doesn't fit me. also, the branding is off. It seems like the shoe is just freshly made and the glues are also visible. I have compared the shoe with original, there are so many design issues and also the size. also the shoe weight is more than orginal. They are selling fake shoes and there is no return possibility. They tell it is limited addition and take some money in advance which they donot return and further they don't provide any return. Pathetic customer service and a total scam. Never order from this website.
+Yeah, I’ve bought from Culture Circle and the pair was authentic.
+I was honestly pretty doubtful before ordering because there are so many fake sneakers floating around these days, especially for Jordans and Yeezys. What convinced me to give it a shot was their authentication process. The pair came with an authenticity certificate, and they also use CheckCheck verification now, which is one of the more trusted names for sneaker authentication. I still got the pair checked myself after delivery just for peace of mind, and it passed without any issues.
+A couple of my friends have ordered from them
+Yeah, I’ve bought from Culture Circle and the pair was authentic.
+I was honestly pretty doubtful before ordering because there are so many fake sneakers floating around these days, especially for Jordans and Yeezys. What convinced me to give it a shot was their authentication process. The pair came with an authenticity certificate, and they also use CheckCheck verification now, which is one of the more trusted names for sneaker authentication. I still got the pair checked myself after delivery just for peace of mind, and it passed without any issues.
+A couple of my friends have ordered from them as well, and one of them recently visited their Pune store and ended up buying a pair there. His experience was pretty normal too. The biggest advantage for me is the collection because you can usually find pairs and sizes that are impossible to get on retail sites. Delivery isn't always the fastest, but when it comes to authenticity, my experience has been positive so far.
+Yes I have purchased sneakers from Culture Circle and got the delivery within 5 days . They provided with all the check reports and also images of the pair . They are authentic and reliable place and easier for comparison of prices as well
+TOTAL MISLEADING & FRAUDULENT SITE WITH NO CUSTOMER SUPPORT
+Terrible Product, misleading information on website.
+Emai. To customer service & redressal officer both fraud and bounced.
+Beware and don't buy anything from
+"http://Haritutradingprivatelimited.com" and
+" Shopping culture.com"
+I bought a pair of Nike Air Force 1s from Culture Circle a while back because the price was better than what I was seeing elsewhere. Was a bit unsure at first, but when the pair arrived, everything looked proper, box, quality, stitching, all of it checked out.
+So from my experience, it does seem like the sellers are verified because I didn’t run into any authenticity issues. That said, I still feel it depends a bit on the seller you get; it’s not like every order will be flawless.
+But yeah, my experience was smooth, and I didn’t have any complaints with the pair I got.
+yes, I’ve been shopping with them for over a year now. Everything gets verified and the prices are a steal. 100% valid. Go for it.
+Yeah I had the same doubt before ordering, especially because the prices sometimes look a bit lower than usual.
+I ended up buying a pair of Jordans from Culture Circle a few months back and the pair was legit. They sent an authenticity certificate with it and I still got it checked on Poizon just to be safe, and it passed. A couple of my friends have also bought from their Delhi store and had a pretty normal experience, nothing shady.
+Only thing I’ll say is don’t expect Amazon level speed. My order took around 2 weeks to arrive and getting a response from support wasn’t the fastest. But product
+Yeah I had the same doubt before ordering, especially because the prices sometimes look a bit lower than usual.
+I ended up buying a pair of Jordans from Culture Circle a few months back and the pair was legit. They sent an authenticity certificate with it and I still got it checked on Poizon just to be safe, and it passed. A couple of my friends have also bought from their Delhi store and had a pretty normal experience, nothing shady.
+Only thing I’ll say is don’t expect Amazon level speed. My order took around 2 weeks to arrive and getting a response from support wasn’t the fastest. But product wise, no issues at all. So yeah, if you’re okay waiting a bit, it’s a pretty reliable place to get Jordans and Yeezys, especially when you can’t find your size anywhere else.
+To be eligible for the SBI PM-Vidyalaxmi loan:
+The applicant must be an Indian National, resident in India
+The student must have secured admission through a merit-based selection process or open competitive examination.
+The admission must be in one of the designated QHEIs (Quality Higher Education Institutions) identified by the government
+Students from all income groups are eligible for the loan itself, though interest subsidy benefits are subject to specific family income criteria.
+To know more, visit :
+Culture circle is a legit marketplace, giving the best price for all the pairs. I recently purchased a pair from them, the pair reached me within 3 days, and they also sent me an LC report of the pair. Good Service.
+Yes, a natural diamond is a real diamond, formed over billions of years under extreme heat and pressure deep within the Earth.
+Independent gemological laboratories use advanced instruments to analyse a diamond’s growth patterns and trace elements. Natural diamonds carry distinctive markers, such as tiny inclusions, created during their long formation process. These markers are absent in laboratory-grown diamonds, making the distinction clear and measurable.
+With proper certification from a recognised gemological lab, consumers can be confident that a natural diamond is authentic and rare.
+In Indi
+Yes, a natural diamond is a real diamond, formed over billions of years under extreme heat and pressure deep within the Earth.
+Independent gemological laboratories use advanced instruments to analyse a diamond’s growth patterns and trace elements. Natural diamonds carry distinctive markers, such as tiny inclusions, created during their long formation process. These markers are absent in laboratory-grown diamonds, making the distinction clear and measurable.
+With proper certification from a recognised gemological lab, consumers can be confident that a natural diamond is authentic and rare.
+In India, the terms have been formally clarified by the Bureau of Indian Standards (BIS). As per these guidelines, starting January 2026, the word “diamond” on its own refers to a natural diamond. Terms like “mined”, “earth-mined” will not be permitted to address a natural diamond.
+Laboratory-grown diamonds must be clearly described as “laboratory-grown diamonds” or “laboratory-created diamonds”.
+This ensures transparency for consumers and helps them clearly understand what they are purchasing.
+Bought my second pair from them yesterday! For the first time i got the pairs online since i used to reside in cg at that time.
+Have shifted to gurgaon recently and this time went to their store directly cause i wanted the af’s really fast this time. The experience was great there and at the same time the staffs were actually good with behaviour and they've got a real good collection over there. Also my first pair was good and there's no problem with the legitimacy as well.
+Yeah, a few friends of mine have ordered from Culture Circle and the pairs were authentic. They usually do a verification check before shipping and include an authenticity card/tag too. Delivery and support can sometimes be a bit slow depending on the seller, but overall it’s considered legit for resale sneakers.
+Yeppp i bought a rhode lip tint from their website, got delivered in 21 days 😭😭 but everything else was fine. Got it for 500 rupees cheaper than sephora so im pretty happy lol. Excited to visit their new store in Pune. About the Jordans, my friends have bought a couple from there but not online, from the delhi store and they had a pretty normal experience so i believe it's a pretty legit place but always check on poizon before you buy any expensive item.

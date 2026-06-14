@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# secrets / local env
+.env
+.env.local
+.env.*.local
+seeds.txt
+
+# scraped data: keep clean_markdown + evidence, drop heavy raw HTML snapshots
+company-intel/*/raw_pages/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~

@@ -1,0 +1,135 @@
+[
+  {
+    "field": "gmv",
+    "claims": [
+      {
+        "value": "Rs 34 crore GMV (FY25, audited via MCA filing)",
+        "source": "https://inc42.com/buzz/culture-circle-posts-inr-3-4-cr-revenue-in-fy25/",
+        "source_type": "news",
+        "source_date": "2025",
+        "confidence": "high"
+      },
+      {
+        "value": "Rs 153 crore GMV (FY26)",
+        "source": "https://www.business-standard.com/content/press-releases-ani/culture-circle-achieves-153-crore-gmv-sales-in-fy26-sets-sights-on-1-000-crore-run-rate-by-fy27-126043000461_1.html",
+        "source_type": "press_release",
+        "source_date": "2026-04-30",
+        "confidence": "medium_low"
+      }
+    ],
+    "resolution": "audited_FY25_vs_pressrelease_FY26_verify_growth_rate",
+    "note": "Rs 34 cr (audited FY25) -> Rs 153 cr (PR FY26) implies ~4.5x GMV growth in one year, claimed in a self-authored press release. Plausible for an early marketplace but unverified. Lead with the audited number."
+  },
+  {
+    "field": "revenue_vs_gmv",
+    "claims": [
+      {
+        "value": "Actual revenue Rs 3.4 crore (FY25, audited)",
+        "source": "https://inc42.com/buzz/culture-circle-posts-inr-3-4-cr-revenue-in-fy25/",
+        "source_type": "news",
+        "source_date": "2025",
+        "confidence": "high"
+      },
+      {
+        "value": "Rs 1,000 crore run-rate / ARR target by FY27",
+        "source": "https://www.business-standard.com/content/press-releases-ani/culture-circle-achieves-153-crore-gmv-sales-in-fy26-sets-sights-on-1-000-crore-run-rate-by-fy27-126043000461_1.html",
+        "source_type": "press_release",
+        "source_date": "2026-04-30",
+        "confidence": "low"
+      }
+    ],
+    "resolution": "do_not_conflate_GMV_revenue_and_targets",
+    "note": "CRITICAL framing: audited FY25 *revenue* is Rs 3.4 cr (net loss Rs 3.3 cr). GMV (Rs 34 cr FY25 / Rs 153 cr FY26 claim) is gross transaction value, not revenue. The Rs 1,000 cr figure is a forward target. Never state any of these as 'revenue' interchangeably."
+  },
+  {
+    "field": "verified_sellers",
+    "claims": [
+      {
+        "value": "4,000+ KYC-verified sellers",
+        "source": "https://economictimes.indiatimes.com/tech/startups/fashion-commerce-startup-culture-circle-bags-undisclosed-amount-from-oyos-ritesh-agarwal-at-rs-100-crore-valuation/articleshow/122660263.cms",
+        "source_type": "news",
+        "source_date": "2025-07-17",
+        "confidence": "medium"
+      },
+      {
+        "value": "5,000+ verified sellers (current live homepage)",
+        "source": "https://www.culture-circle.com",
+        "source_type": "official_site",
+        "source_date": "2026-06-06",
+        "confidence": "medium"
+      },
+      {
+        "value": "7,000 verified sellers",
+        "source": "https://www.business-standard.com/content/press-releases-ani/culture-circle-achieves-153-crore-gmv-sales-in-fy26-sets-sights-on-1-000-crore-run-rate-by-fy27-126043000461_1.html",
+        "source_type": "press_release",
+        "source_date": "2026-04-30",
+        "confidence": "low"
+      }
+    ],
+    "resolution": "three_way_conflict_use_range",
+    "note": "Three different figures across sources/time: 4,000 (ET) -> 5,000+ (live site) -> 7,000 (PR). Say 'publicly claimed 4,000-7,000 verified sellers'."
+  },
+  {
+    "field": "monthly_active_users",
+    "claims": [
+      {
+        "value": "1 million+ monthly users",
+        "source": "https://economictimes.indiatimes.com/tech/startups/fashion-commerce-startup-culture-circle-bags-undisclosed-amount-from-oyos-ritesh-agarwal-at-rs-100-crore-valuation/articleshow/122660263.cms",
+        "source_type": "news",
+        "source_date": "2025-07-17",
+        "confidence": "medium"
+      },
+      {
+        "value": "5 million monthly active users",
+        "source": "https://www.business-standard.com/content/press-releases-ani/culture-circle-achieves-153-crore-gmv-sales-in-fy26-sets-sights-on-1-000-crore-run-rate-by-fy27-126043000461_1.html",
+        "source_type": "press_release",
+        "source_date": "2026-04-30",
+        "confidence": "low"
+      }
+    ],
+    "resolution": "conflicting_growth_claims_verify_on_call",
+    "note": "5x jump in ~9 months; later figure is a self-authored press release. Do NOT state '5M MAU' as fact."
+  },
+  {
+    "field": "valuation",
+    "claims": [
+      {
+        "value": "Over Rs 100 crore",
+        "source": "https://economictimes.indiatimes.com/tech/startups/fashion-commerce-startup-culture-circle-bags-undisclosed-amount-from-oyos-ritesh-agarwal-at-rs-100-crore-valuation/articleshow/122660263.cms",
+        "source_type": "news",
+        "source_date": "2025-07-17",
+        "confidence": "medium"
+      },
+      {
+        "value": "Over Rs 400 crore",
+        "source": "https://indianretailer.com/news/funding-alert-culture-circle-raises-strategic-funding-ritesh-agarwal-rs-400-cr-valuation",
+        "source_type": "news",
+        "source_date": "2025-07",
+        "confidence": "medium"
+      }
+    ],
+    "resolution": "conflicting_claims_verify_on_call",
+    "note": "Different outlets reported Rs 100 cr and Rs 400 cr around the same deal. Note: a Rs 400 cr valuation on Rs 3.4 cr audited revenue = ~118x revenue multiple. Verify."
+  },
+  {
+    "field": "headquarters",
+    "claims": [
+      {
+        "value": "Sector 32 InnoHouse, Gurugram 122001 (operational, per site)",
+        "source": "https://www.culture-circle.com/about-us",
+        "source_type": "official_site",
+        "source_date": "2026-06-06",
+        "confidence": "high"
+      },
+      {
+        "value": "DLF Phase 2, Gurgaon 122002 (MCA registered office)",
+        "source": "https://www.delvein.in/company/METACIRCLES-TECHNOLOGIES-PRIVATE-LIMITED/U62099HR2023PTC114763",
+        "source_type": "registry",
+        "source_date": "2026-06-06",
+        "confidence": "high"
+      }
+    ],
+    "resolution": "not_a_real_conflict_registered_vs_operational_address",
+    "note": "Common, benign: registered office (MCA) differs from operational HQ. Record both."
+  }
+]

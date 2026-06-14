@@ -1,0 +1,24 @@
+# ── clap: source-grounded company research engine ──────────────────────────
+# Core (always needed)
+httpx>=0.27              # HTTP client for static fetches + API calls
+tldextract>=5.1          # URL canonicalisation / domain parsing
+python-dateutil>=2.9     # lenient date parsing for recency scoring
+rich>=13.7               # readable CLI output
+
+# Extraction layer (referenced GitHub tools)
+trafilatura>=1.9         # adbar/trafilatura  — clean article/main-text extraction
+extruct>=0.17            # extruct           — JSON-LD / OpenGraph / schema.org metadata
+beautifulsoup4>=4.12     # fallback HTML parsing
+lxml>=5.2
+
+# Optional dynamic crawling (JS-rendered pages). Heavy: pulls a headless browser.
+#   pip install "clap[dynamic]"  ->  installs these, then run: crawl4ai-setup
+# crawl4ai>=0.4          # unclecode/crawl4ai — LLM-ready markdown crawling
+# playwright>=1.44       # microsoft/playwright-python
+
+# Optional source-discovery providers (need API keys; see clap/config.py)
+# tavily-python>=0.5
+# exa-py>=1.0
+
+# LLM claim extraction (source-grounded). Reads ANTHROPIC_API_KEY from env.
+anthropic>=0.40

@@ -1,0 +1,86 @@
+{
+  "brand_name": "Culture Circle",
+  "legal_name": {
+    "value": "Metacircles Technologies Private Limited",
+    "source": "https://www.culture-circle.com/about-us",
+    "confidence": "high"
+  },
+  "website": "https://www.culture-circle.com",
+  "cin": {
+    "value": "U62099HR2023PTC114763",
+    "source": "https://www.delvein.in/company/METACIRCLES-TECHNOLOGIES-PRIVATE-LIMITED/U62099HR2023PTC114763",
+    "confidence": "high"
+  },
+  "founding_year": {
+    "value": "2023 (incorporated 2023-09-06)",
+    "source": "MCA registry",
+    "confidence": "high"
+  },
+  "country": "India",
+  "headquarters_operational": {
+    "value": "2nd floor, InnoHouse, Plot 9, 4 Bay, Institutional Area, Sector 32, Gurugram, Haryana 122001",
+    "source": "https://www.culture-circle.com/about-us",
+    "confidence": "high"
+  },
+  "headquarters_registered": {
+    "value": "K16/24, Ground Floor, DLF Phase 2, DLF QE, Gurgaon, Haryana 122002",
+    "source": "MCA registry",
+    "confidence": "high"
+  },
+  "gst": {
+    "value": "06AARCM2647M1ZV (Haryana), 36AARCM2647M1ZS (Telangana)",
+    "source": "registry aggregators",
+    "confidence": "medium"
+  },
+  "founders": {
+    "value": "Devansh Jain Nawal (IIM Ahmedabad, ex-Goldman Sachs); Ackshay Jain (ex-Google)",
+    "source": "https://yourstory.com/companies/culture-circle",
+    "confidence": "high"
+  },
+  "employee_count": {
+    "value": "11-20",
+    "source": "https://yourstory.com/companies/culture-circle",
+    "confidence": "medium"
+  },
+  "business_model": {
+    "value": "B2C / B2B2C marketplace aggregator ('Trivago for sneakers') connecting buyers with verified reseller partners; revenue via technology, authentication and facilitative fees",
+    "source": "https://www.culture-circle.com/about-us",
+    "confidence": "high"
+  },
+  "product_categories": {
+    "value": "Sneakers, apparel, accessories, jewellery, watches, handbags, streetwear; luxury brands (Nike, Adidas, Jordan, Yeezy, Supreme, Balenciaga, Dior, LV, Gucci, Prada)",
+    "source": "https://www.culture-circle.com/",
+    "confidence": "high"
+  },
+  "channels": {
+    "value": "Website + iOS app + Android app + 3 physical stores (Delhi, Hyderabad, Pune); UAE expansion planned",
+    "source": "https://www.culture-circle.com/",
+    "confidence": "high"
+  },
+  "authentication_process": {
+    "value": "SourceX proprietary AI authentication engine; 5-step verification + 'legit check report'; dual authentication certificate via CheckCheck partnership",
+    "source": "https://www.culture-circle.com/about-us",
+    "confidence": "high"
+  },
+  "financials_fy25_audited": {
+    "value": "Revenue Rs 3.4 cr (~10x YoY); GMV Rs 34 cr; net loss Rs 3.3 cr; total expenses Rs 7.1 cr; ad spend Rs 2.6 cr (~76% of revenue). First full operational year.",
+    "source": "https://inc42.com/buzz/culture-circle-posts-inr-3-4-cr-revenue-in-fy25/",
+    "confidence": "high"
+  },
+  "uae_status": {
+    "value": "Operational — live /ae/ storefront with its own terms, returns, shipping & shipping-protection (beyond the 'planned 4 stores' PR claim)",
+    "source": "https://www.culture-circle.com/ae/terms",
+    "confidence": "high"
+  },
+  "conflicted_fields": [
+    "gmv",
+    "revenue_vs_gmv",
+    "monthly_active_users",
+    "verified_sellers",
+    "valuation",
+    "headquarters"
+  ],
+  "generated_at": "2026-06-07",
+  "claim_count": 62,
+  "_provenance": "Sources discovered via Tavily + scraped (trafilatura, robots-aware) in this run; synthesis done in-conversation (no Anthropic API). A later pass recovered the remaining anti-bot/geo-blocked sources (Economic Times 451, YourStory, Quora, and five Reddit threads) by rendering each PUBLIC logged-out page in a headless browser (Playwright/Chromium) — no login, no account, no cookies — paired with trafilatura extraction; those rows are tagged eng:playwright in 00_source_index.csv. Every value traces to evidence/claims.jsonl. Contested numbers live in evidence/conflicts.json, not here."
+}

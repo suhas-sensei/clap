@@ -1,0 +1,57 @@
+[
+  {
+    "field": "funding",
+    "claims": [
+      {
+        "value": "₹ 2,290.00",
+        "source": "https://www.rasluxuryoils.com",
+        "source_type": "official_site",
+        "source_date": "2026-06-12",
+        "confidence": "low"
+      },
+      {
+        "value": "$17.7",
+        "source": "https://tracxn.com/d/companies/rasluxuryoils/__M85tkHboX0lR_JjlYflyZ8uTf3DIiL7UVaYYwLPDGko",
+        "source_type": "registry",
+        "source_date": "2026-06-12",
+        "confidence": "low"
+      },
+      {
+        "value": "₹ 2,290.00",
+        "source": "https://www.rasluxuryoils.com/en-us",
+        "source_type": "official_site",
+        "source_date": "2026-06-12",
+        "confidence": "low"
+      },
+      {
+        "value": "INR 200",
+        "source": "https://www.rasluxuryoils.com/pages/shipping-returns",
+        "source_type": "official_site",
+        "source_date": "2026-06-12",
+        "confidence": "low"
+      },
+      {
+        "value": "INR 200",
+        "source": "https://www.uae.rasluxuryoils.com/pages/shipping-returns",
+        "source_type": "official_site",
+        "source_date": "2026-06-12",
+        "confidence": "low"
+      },
+      {
+        "value": "Rs. 510",
+        "source": "https://www.uae.rasluxuryoils.com/collections/face-mist-1",
+        "source_type": "official_site",
+        "source_date": "2026-06-12",
+        "confidence": "low"
+      },
+      {
+        "value": "rs 20",
+        "source": "https://www.naukri.com/ras-luxury-oils-jobs-careers-123927581",
+        "source_type": "job",
+        "source_date": "2026-06-12",
+        "confidence": "low"
+      }
+    ],
+    "resolution": "conflicting_claims_verify_on_call"
+  }
+]
